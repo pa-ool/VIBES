@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZIKEL AURÉA Cosmetics – Glow Starts With Skin That Breathes</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="description" content="ZIKEL AURÉA Cosmetics – luxury skincare for radiant, glowing skin. Confidence, elegance, and natural beauty through premium skincare products." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-main">ZIKEL</span>
+        <span class="logo-accent">AURÉA</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home"        class="nav-link">Home</a>
+        <a href="#products"    class="nav-link">Products</a>
+        <a href="#ingredients" class="nav-link">Ingredients</a>
+        <a href="#reviews"     class="nav-link">Reviews</a>
+        <a href="#contact"     class="nav-link">Contact</a>
+        <a href="#products"    class="nav-cta btn-ripple">Shop Now</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home"        class="mobile-link" data-close>Home</a>
+      <a href="#products"    class="mobile-link" data-close>Products</a>
+      <a href="#ingredients" class="mobile-link" data-close>Ingredients</a>
+      <a href="#reviews"     class="mobile-link" data-close>Reviews</a>
+      <a href="#contact"     class="mobile-link" data-close>Contact</a>
+      <a href="#products"    class="mobile-link mobile-cta btn-ripple" data-close>Shop Now</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <!-- Decorative floating orbs -->
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+
+      <div class="hero-content fade-in">
+        <div class="hero-badge">
+          <i class="fa-solid fa-star"></i> Premium Luxury Skincare
+        </div>
+        <h1 class="hero-headline">
+          Glow Starts With<br />
+          <em>Skin That Breathes</em>
+        </h1>
+        <p class="hero-sub">
+          Unlock your skin's natural radiance with ZIKEL AURÉA's meticulously crafted
+          formulas. Where science meets elegance — and confidence becomes your signature glow.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary btn-ripple">
+            Shop Collection <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#ingredients" class="btn btn-ghost">
+            Our Ingredients <i class="fa-solid fa-leaf"></i>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">98%</span>
+            <span class="stat-label">Saw Visible Glow</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">50K+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Natural Botanicals</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual fade-in-right">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-bg"></div>
+          <div class="hero-product-display">
+            <!-- SVG Bottle Illustration -->
+            <svg class="product-svg" viewBox="0 0 260 400" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="bottleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%"   stop-color="#FFD1B3" />
+                  <stop offset="50%"  stop-color="#FF6A2E" />
+                  <stop offset="100%" stop-color="#C84A1A" />
+                </linearGradient>
+                <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%"   stop-color="#1A1A1A" />
+                  <stop offset="100%" stop-color="#3a3a3a" />
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                  <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              <!-- Bottle body -->
+              <rect x="60" y="120" width="140" height="230" rx="30" ry="30" fill="url(#bottleGrad)" filter="url(#glow)" />
+              <!-- Bottle neck -->
+              <rect x="95" y="80" width="70" height="50" rx="10" ry="10" fill="url(#bottleGrad)" />
+              <!-- Cap -->
+              <rect x="85" y="40" width="90" height="48" rx="14" ry="14" fill="url(#capGrad)" />
+              <!-- Shine highlights -->
+              <rect x="80" y="135" width="18" height="100" rx="9" fill="rgba(255,255,255,0.25)" />
+              <rect x="105" y="125" width="8" height="60" rx="4" fill="rgba(255,255,255,0.15)" />
+              <!-- Label area -->
+              <rect x="78" y="175" width="104" height="120" rx="12" fill="rgba(255,255,255,0.18)" />
+              <!-- Label text lines -->
+              <rect x="92" y="195" width="76" height="6" rx="3" fill="rgba(255,255,255,0.7)" />
+              <rect x="100" y="209" width="60" height="4" rx="2" fill="rgba(255,255,255,0.5)" />
+              <rect x="88" y="225" width="84" height="3" rx="1.5" fill="rgba(255,255,255,0.35)" />
+              <rect x="88" y="234" width="84" height="3" rx="1.5" fill="rgba(255,255,255,0.35)" />
+              <rect x="88" y="243" width="60" height="3" rx="1.5" fill="rgba(255,255,255,0.35)" />
+              <!-- Z logo on label -->
+              <text x="130" y="273" font-family="serif" font-size="22" font-weight="bold"
+                    fill="rgba(255,255,255,0.85)" text-anchor="middle">ZA</text>
+              <!-- Drop ornament -->
+              <ellipse cx="130" cy="380" rx="40" ry="6" fill="rgba(200,74,26,0.25)" />
+            </svg>
+
+            <!-- Floating badges -->
+            <div class="float-badge badge-left">
+              <i class="fa-solid fa-leaf"></i>
+              <span>100% Natural</span>
+            </div>
+            <div class="float-badge badge-right">
+              <i class="fa-solid fa-droplet"></i>
+              <span>Hydrating</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#products" class="scroll-indicator" aria-label="Scroll down">
+        <span>Scroll</span>
+        <div class="scroll-line">
+          <div class="scroll-dot"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- ===================== FEATURED PRODUCTS ===================== -->
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Our Collection</span>
+          <h2 class="section-title">Crafted for Your Glow</h2>
+          <p class="section-desc">
+            Each formula is a love letter to your skin — potent, clean, and luxuriously effective.
+          </p>
+        </div>
+
+        <div class="products-grid">
+
+          <!-- Product 1 -->
+          <article class="product-card reveal" style="--delay: 0.1s">
+            <div class="product-badge">Best Seller</div>
+            <div class="product-image-wrap">
+              <div class="product-placeholder" data-icon="fa-sun" data-color="#FF6A2E">
+                <div class="placeholder-inner">
+                  <i class="fa-regular fa-sun"></i>
+                  <div class="placeholder-rings">
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="quick-view btn-ripple">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Serum</span>
+              <h3 class="product-name">Radiance Vitamin C Serum</h3>
+              <p class="product-desc">Brightens dark spots and boosts collagen for a luminous, even complexion.</p>
+              <div class="product-footer">
+                <span class="product-price">$48.00</span>
+                <button class="btn-add btn-ripple">
+                  <i class="fa-solid fa-bag-shopping"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card reveal" style="--delay: 0.2s">
+            <div class="product-badge badge-new">New</div>
+            <div class="product-image-wrap">
+              <div class="product-placeholder" data-icon="fa-droplet" data-color="#C84A1A">
+                <div class="placeholder-inner">
+                  <i class="fa-solid fa-droplet"></i>
+                  <div class="placeholder-rings">
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="quick-view btn-ripple">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Moisturizer</span>
+              <h3 class="product-name">Hydrating Hyaluronic Moisturizer</h3>
+              <p class="product-desc">Deep moisture surge that plumps and softens even the driest skin all day.</p>
+              <div class="product-footer">
+                <span class="product-price">$56.00</span>
+                <button class="btn-add btn-ripple">
+                  <i class="fa-solid fa-bag-shopping"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card reveal" style="--delay: 0.3s">
+            <div class="product-image-wrap">
+              <div class="product-placeholder" data-icon="fa-leaf" data-color="#8B5E3C">
+                <div class="placeholder-inner">
+                  <i class="fa-solid fa-leaf"></i>
+                  <div class="placeholder-rings">
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="quick-view btn-ripple">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Cleanser</span>
+              <h3 class="product-name">Botanical Glow Cleanser</h3>
+              <p class="product-desc">Gentle botanical blend that purifies without stripping your skin's natural barrier.</p>
+              <div class="product-footer">
+                <span class="product-price">$38.00</span>
+                <button class="btn-add btn-ripple">
+                  <i class="fa-solid fa-bag-shopping"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card reveal" style="--delay: 0.4s">
+            <div class="product-badge badge-limited">Limited</div>
+            <div class="product-image-wrap">
+              <div class="product-placeholder" data-icon="fa-heart" data-color="#FF6A2E">
+                <div class="placeholder-inner">
+                  <i class="fa-solid fa-heart"></i>
+                  <div class="placeholder-rings">
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="product-overlay">
+                <button class="quick-view btn-ripple">Quick View</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Lip Care</span>
+              <h3 class="product-name">Sunset Glow Lip Oil</h3>
+              <p class="product-desc">Nourishing lip oil with a sheer sunset tint for pillowy soft, kissable lips.</p>
+              <div class="product-footer">
+                <span class="product-price">$28.00</span>
+                <button class="btn-add btn-ripple">
+                  <i class="fa-solid fa-bag-shopping"></i> Add to Bag
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /products-grid -->
+
+        <div class="products-cta reveal">
+          <a href="#" class="btn btn-primary btn-ripple">
+            View Full Collection <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INGREDIENTS ===================== -->
+    <section class="ingredients" id="ingredients">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">The Science of Glow</span>
+          <h2 class="section-title">What's Inside Every Drop</h2>
+          <p class="section-desc">
+            We believe beautiful skin starts with honest, powerful ingredients — nothing harmful, nothing hidden.
+          </p>
+        </div>
+
+        <div class="ingredients-layout">
+
+          <!-- Left column – main feature -->
+          <div class="ingredients-feature reveal">
+            <div class="feature-card">
+              <div class="feature-glow"></div>
+              <div class="feature-icon">
+                <i class="fa-solid fa-flask-vial"></i>
+              </div>
+              <h3>Formulated with Purpose</h3>
+              <p>
+                Every ZIKEL AURÉA formula is developed by cosmetic scientists and
+                tested on real skin. We combine cutting-edge active ingredients with
+                time-honoured botanical wisdom for results you can feel in the mirror.
+              </p>
+              <ul class="feature-list">
+                <li><i class="fa-solid fa-check"></i> Dermatologist Tested</li>
+                <li><i class="fa-solid fa-check"></i> Cruelty Free &amp; Vegan</li>
+                <li><i class="fa-solid fa-check"></i> No Parabens or Sulfates</li>
+                <li><i class="fa-solid fa-check"></i> Sustainably Sourced</li>
+              </ul>
+              <a href="#products" class="btn btn-primary btn-ripple">Shop Formulas</a>
+            </div>
+          </div>
+
+          <!-- Right column – ingredient cards -->
+          <div class="ingredients-cards">
+
+            <div class="ingredient-card reveal" style="--delay: 0.1s">
+              <div class="ingredient-icon-wrap" style="--ic: #FF6A2E">
+                <i class="fa-solid fa-sun"></i>
+              </div>
+              <div class="ingredient-content">
+                <span class="ingredient-badge">Antioxidant</span>
+                <h4>Vitamin C</h4>
+                <p>A powerhouse brightener that fades hyperpigmentation, evens skin tone, and defends against free-radical damage for a lit-from-within glow.</p>
+                <div class="ingredient-tags">
+                  <span>Brightening</span>
+                  <span>Anti-Aging</span>
+                  <span>Protective</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ingredient-card reveal" style="--delay: 0.2s">
+              <div class="ingredient-icon-wrap" style="--ic: #C84A1A">
+                <i class="fa-solid fa-droplet"></i>
+              </div>
+              <div class="ingredient-content">
+                <span class="ingredient-badge">Humectant</span>
+                <h4>Hyaluronic Acid</h4>
+                <p>Binds up to 1000× its weight in water, delivering intense, long-lasting hydration that plumps fine lines and restores supple, bouncy skin.</p>
+                <div class="ingredient-tags">
+                  <span>Hydrating</span>
+                  <span>Plumping</span>
+                  <span>Soothing</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ingredient-card reveal" style="--delay: 0.3s">
+              <div class="ingredient-icon-wrap" style="--ic: #8B5E3C">
+                <i class="fa-solid fa-seedling"></i>
+              </div>
+              <div class="ingredient-content">
+                <span class="ingredient-badge">Botanical</span>
+                <h4>Botanical Oils</h4>
+                <p>A curated blend of rosehip, jojoba, and marula oils that nourish deeply, restore elasticity, and leave skin irresistibly smooth and glowing.</p>
+                <div class="ingredient-tags">
+                  <span>Nourishing</span>
+                  <span>Restoring</span>
+                  <span>Softening</span>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /ingredients-cards -->
+        </div><!-- /ingredients-layout -->
+      </div>
+    </section>
+
+    <!-- ===================== REVIEWS ===================== -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Real Stories</span>
+          <h2 class="section-title">Words from Our Glow Community</h2>
+          <p class="section-desc">
+            Thousands of women trust ZIKEL AURÉA every day. Here is what they are saying.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+
+          <!-- Review 1 -->
+          <div class="review-card reveal" style="--delay: 0.1s">
+            <div class="review-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+              "The Vitamin C Serum literally transformed my skin in three weeks. My dark spots have
+              faded and I get compliments every day. ZIKEL AURÉA is the real deal — absolutely obsessed!"
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" data-initials="AM">
+                <span>AM</span>
+              </div>
+              <div class="reviewer-info">
+                <strong>Amara M.</strong>
+                <span>Verified Buyer &nbsp;✔</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="review-card review-featured reveal" style="--delay: 0.2s">
+            <div class="review-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+              "I have dry skin and nothing ever worked until I found the Hyaluronic Moisturizer.
+              It soaks in so fast and my skin stays plump all day. This is permanently on my shelf —
+              I already bought my third jar!"
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" data-initials="TN">
+                <span>TN</span>
+              </div>
+              <div class="reviewer-info">
+                <strong>Temi N.</strong>
+                <span>Verified Buyer &nbsp;✔</span>
+              </div>
+            </div>
+            <div class="featured-tag">⭐ Top Review</div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="review-card reveal" style="--delay: 0.3s">
+            <div class="review-quote"><i class="fa-solid fa-quote-left"></i></div>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-regular fa-star-half-stroke"></i>
+            </div>
+            <p class="review-text">
+              "The Sunset Glow Lip Oil is everything! It gives such a gorgeous tint and keeps
+              my lips moisturized for hours. The packaging is stunning too. I feel like royalty
+              every time I use it. 100% recommend!"
+            </p>
+            <div class="reviewer">
+              <div class="reviewer-avatar" data-initials="ZO">
+                <span>ZO</span>
+              </div>
+              <div class="reviewer-info">
+                <strong>Zara O.</strong>
+                <span>Verified Buyer &nbsp;✔</span>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /reviews-grid -->
+
+        <!-- Trust bar -->
+        <div class="trust-bar reveal">
+          <div class="trust-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Dermatologist Approved</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Free Shipping Over $60</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <i class="fa-solid fa-rotate-left"></i>
+            <span>30-Day Glow Guarantee</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <i class="fa-solid fa-lock"></i>
+            <span>Secure Checkout</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <section class="newsletter" id="contact">
+      <div class="newsletter-orb orb-a"></div>
+      <div class="newsletter-orb orb-b"></div>
+
+      <div class="container">
+        <div class="newsletter-inner reveal">
+          <div class="newsletter-icon">
+            <i class="fa-solid fa-envelope-open-text"></i>
+          </div>
+          <span class="section-tag tag-light">Stay in the Loop</span>
+          <h2>Join the Glow Community</h2>
+          <p>
+            Be the first to know about new launches, exclusive offers, and
+            skincare secrets straight from Anu's desk.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="form-group">
+              <input
+                type="email"
+                id="emailInput"
+                class="newsletter-input"
+                placeholder="Enter your email address"
+                aria-label="Email address"
+                required
+              />
+              <button type="submit" class="btn btn-subscribe btn-ripple">
+                Subscribe <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+            <p class="form-note">
+              <i class="fa-solid fa-lock"></i>
+              We respect your privacy. No spam, ever. Unsubscribe anytime.
+            </p>
+          </form>
+
+          <div class="newsletter-success" id="newsletterSuccess" aria-live="polite">
+            <i class="fa-solid fa-circle-check"></i>
+            <p>You're in! Welcome to the Glow Community ✨</p>
+          </div>
+
+          <div class="newsletter-perks">
+            <div class="perk">
+              <i class="fa-solid fa-gift"></i>
+              <span>10% Off First Order</span>
+            </div>
+            <div class="perk">
+              <i class="fa-solid fa-star"></i>
+              <span>Exclusive Member Deals</span>
+            </div>
+            <div class="perk">
+              <i class="fa-solid fa-bell"></i>
+              <span>Early Access Launches</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main><!-- /main -->
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-main">ZIKEL</span>
+            <span class="logo-accent">AURÉA</span>
+          </a>
+          <p class="footer-tagline">
+            Luxury skincare crafted for women who celebrate their natural glow.
+            Founded with love by Annabel "Anu".
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Pinterest">
+              <i class="fa-brands fa-pinterest-p"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#ingredients">Ingredients</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Products -->
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="#products">Vitamin C Serum</a></li>
+            <li><a href="#products">Hyaluronic Moisturizer</a></li>
+            <li><a href="#products">Botanical Cleanser</a></li>
+            <li><a href="#products">Sunset Lip Oil</a></li>
+            <li><a href="#products">View All</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns &amp; Exchanges</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+
+      </div><!-- /footer-top -->
+
+      <div class="footer-bottom">
+        <p>© 2026 <strong>ZIKEL AURÉA Cosmetics</strong>. All rights reserved.</p>
+        <p class="footer-credit">
+          Designed with <i class="fa-solid fa-heart" style="color:#FF6A2E"></i> for Annabel "Anu"
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
